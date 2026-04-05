@@ -1,0 +1,300 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "38fc9274c199b465",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8121aaea03042b63",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "preview",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Home"
+            }
+          },
+          {
+            "id": "f9ea98f259ee51f4",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "agentfiles-view",
+              "state": {},
+              "pinned": true,
+              "icon": "cpu",
+              "title": "Agentfiles"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dea565b9db21ebfd",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f4ab47d5078c170",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "accb6514944cc884",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Trình duyệt tệp"
+            }
+          },
+          {
+            "id": "864acd5dc752a546",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "8bb705a2294e631b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          },
+          {
+            "id": "4e21252d2ace96a1",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 334.5
+  },
+  "right": {
+    "id": "a036176f69f4b3b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "556928b4547c6a81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37c1adc0a6f8b47f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến của Dashboard"
+            }
+          },
+          {
+            "id": "afe2865f1b8f6ba9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra từ Dashboard"
+            }
+          },
+          {
+            "id": "dced0bd2e7c04032",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Thẻ"
+            }
+          },
+          {
+            "id": "f2c361e2044d4e2e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tất cả thuộc tính"
+            }
+          },
+          {
+            "id": "833bff64bd2f57a6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương của Dashboard"
+            }
+          },
+          {
+            "id": "8290a199b5c9c67d",
+            "type": "leaf",
+            "state": {
+              "type": "agent-client-chat-view",
+              "state": {},
+              "icon": "bot-message-square",
+              "title": "Agent client"
+            }
+          },
+          {
+            "id": "77fe9e23269c2460",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          },
+          {
+            "id": "13aa9c76e175d966",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Dashboard.md"
+              },
+              "icon": "lucide-info",
+              "title": "Thuộc tính tệp cho Dashboard"
+            }
+          },
+          {
+            "id": "bd8fbcfc1bffa444",
+            "type": "leaf",
+            "state": {
+              "type": "oz-calendar",
+              "state": {},
+              "icon": "OZCAL_ICON",
+              "title": "OZ Calendar"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 346.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Mở bộ chuyển đổi nhanh": false,
+      "graph:Mở xem biểu đồ": false,
+      "canvas:Tạo bảng mới": false,
+      "daily-notes:Mở ghi chú hôm nay": false,
+      "templates:Chèn mẫu": false,
+      "command-palette:Mở khay lệnh": false,
+      "bases:Tạo cơ sở mới": false,
+      "quickadd:QuickAdd": false,
+      "notebook-navigator:Notebook Navigator": false,
+      "darlal-switcher-plus:Open in Headings Mode": false,
+      "darlal-switcher-plus:Open Symbols for the active editor": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian42-brat:BRAT": false,
+      "agent-client:Open agent client": false,
+      "agentfiles:Agentfiles": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-lookup:Smart Lookup: Open lookup view": false,
+      "omnisearch:Omnisearch": false,
+      "iconic:Open rulebook": false,
+      "homepage:Open homepage": false,
+      "obsidian-kanban:Create new board": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "8290a199b5c9c67d",
+  "lastOpenFiles": [
+    "Chưa đặt tên 1.md",
+    "Chưa đặt tên.md",
+    "2026-04-04.md",
+    "05-04-2026.md",
+    "Home.md",
+    "Agent Client/agent_client_20260405_040459.md",
+    "Agents Dashboard.md.md",
+    "Untitled Kanban.md",
+    "Chưa đặt tên.canvas",
+    "Untitled Kanban 1.md",
+    "2026-04-05.md",
+    "a.md.md",
+    "Chats/chat-2026-04-04T20-50-56-056Z.md",
+    "Excalidraw/Drawing 2026-04-05 04.03.12.excalidraw.md",
+    "Agent Client",
+    "Excalidraw/Drawing 2026-04-05 04.03.03.excalidraw.md",
+    "Excalidraw/Drawing 2026-04-05 04.02.47.excalidraw.md",
+    "Excalidraw",
+    "Chats",
+    "00_OS/agent/registry/Agents & Skills Registry.md.md",
+    "00_OS/agent/registry",
+    "00_OS/agent",
+    "00_OS",
+    "Chưa đặt tên/Chưa đặt tên.md",
+    "00_OS/agents/skills.md",
+    "00_OS/agents/skills",
+    "00_OS/agents",
+    "00_OS"
+  ]
+}

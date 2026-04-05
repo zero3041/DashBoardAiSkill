@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "sessionId": "019d5a4e-dbf9-7b51-aed1-9fe22d5be95d",
+  "agentId": "codex-acp",
+  "messages": [
+    {
+      "id": "e84b71a9-3902-4233-8a22-9ac700c85a4b",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "Hi",
+          "autoMentionContext": {
+            "noteName": "Drawing 2026-04-05 04.03.12.excalidraw",
+            "notePath": "Excalidraw/Drawing 2026-04-05 04.03.12.excalidraw.md"
+          }
+        }
+      ],
+      "timestamp": "2026-04-04T21:04:59.037Z"
+    },
+    {
+      "id": "b0c757b5-5f7f-4586-9890-681a62e87938",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "Hi. What do you need help with?"
+        }
+      ],
+      "timestamp": "2026-04-04T21:05:07.377Z"
+    },
+    {
+      "id": "96348f7e-ba1a-41dc-870b-a5a3dc15bb1f",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "Tiếng việt",
+          "autoMentionContext": {
+            "noteName": "Drawing 2026-04-05 04.03.12.excalidraw",
+            "notePath": "Excalidraw/Drawing 2026-04-05 04.03.12.excalidraw.md"
+          }
+        }
+      ],
+      "timestamp": "2026-04-04T21:05:12.641Z"
+    },
+    {
+      "id": "693b88e5-b8fb-4447-bb6c-4544ba50991c",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "Được. Mình sẽ trả lời bằng tiếng Việt.\n\nBạn cần mình hỗ trợ gì?"
+        }
+      ],
+      "timestamp": "2026-04-04T21:05:14.510Z"
+    }
+  ],
+  "savedAt": "2026-04-04T21:05:14.926Z"
+}

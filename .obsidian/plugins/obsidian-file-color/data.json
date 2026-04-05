@@ -1,0 +1,27 @@
+{
+  "cascadeColors": true,
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "V1rhhe6XF49IdAgit790d",
+      "name": "Red",
+      "value": "#ff0000"
+    },
+    {
+      "id": "5v0DdweMbtLfAztQOS1pg",
+      "name": "White",
+      "value": "#ffffff"
+    },
+    {
+      "id": "9t8skSoAY0AZzT19ZaEED",
+      "name": "Black",
+      "value": "#000000"
+    },
+    {
+      "id": "rKlws__3cgqkUBVUvXMJc",
+      "name": "Green",
+      "value": "#00ff55"
+    }
+  ],
+  "fileColors": []
+}

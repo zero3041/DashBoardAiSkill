@@ -1,0 +1,88 @@
+{
+  "claude": {
+    "id": "claude-code-acp",
+    "displayName": "Claude Code",
+    "apiKey": "",
+    "command": "claude-agent-acp",
+    "args": [],
+    "env": []
+  },
+  "codex": {
+    "id": "codex-acp",
+    "displayName": "Codex",
+    "apiKey": "",
+    "command": "C:\\Program Files\\nodejs\\codex-acp",
+    "args": [],
+    "env": []
+  },
+  "gemini": {
+    "id": "gemini-cli",
+    "displayName": "Gemini CLI",
+    "apiKey": "",
+    "command": "gemini",
+    "args": [
+      "--experimental-acp"
+    ],
+    "env": []
+  },
+  "customAgents": [],
+  "defaultAgentId": "codex-acp",
+  "autoAllowPermissions": false,
+  "autoMentionActiveNote": true,
+  "enableSystemNotifications": true,
+  "debugMode": false,
+  "nodePath": "C:\\Program Files\\nodejs\\node.exe",
+  "exportSettings": {
+    "defaultFolder": "Agent Client",
+    "filenameTemplate": "agent_client_{date}_{time}",
+    "autoExportOnNewChat": false,
+    "autoExportOnCloseChat": false,
+    "openFileAfterExport": true,
+    "includeImages": true,
+    "imageLocation": "obsidian",
+    "imageCustomFolder": "Agent Client",
+    "frontmatterTag": "agent-client"
+  },
+  "windowsWslMode": false,
+  "sendMessageShortcut": "enter",
+  "chatViewLocation": "right-tab",
+  "displaySettings": {
+    "autoCollapseDiffs": false,
+    "diffCollapseThreshold": 10,
+    "maxNoteLength": 10000,
+    "maxSelectionLength": 10000,
+    "showEmojis": true,
+    "fontSize": 12
+  },
+  "savedSessions": [
+    {
+      "sessionId": "019d5c9c-23af-76e0-9351-f4ccde6da43e",
+      "agentId": "codex-acp",
+      "cwd": "E:\\AI_AGENT\\Obsidian_Skills",
+      "title": "007\nClaude Code\nCodex\nAntigravity\n22.8 KB\n23.3k ch...",
+      "createdAt": "2026-04-05T07:48:32.047Z",
+      "updatedAt": "2026-04-05T07:48:32.047Z"
+    },
+    {
+      "sessionId": "019d5a4e-dbf9-7b51-aed1-9fe22d5be95d",
+      "agentId": "codex-acp",
+      "cwd": "E:\\AI_AGENT\\Obsidian_Skills",
+      "title": "Hi",
+      "createdAt": "2026-04-04T21:05:07.598Z",
+      "updatedAt": "2026-04-04T21:05:07.598Z"
+    }
+  ],
+  "lastUsedModels": {},
+  "lastUsedModes": {},
+  "enableFloatingChat": false,
+  "floatingButtonImage": "",
+  "floatingWindowSize": {
+    "width": 400,
+    "height": 500
+  },
+  "floatingWindowPosition": {
+    "x": 1470,
+    "y": 482
+  },
+  "floatingButtonPosition": null
+}
